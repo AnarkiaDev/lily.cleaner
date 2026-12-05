@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <!-- Ícone do Lily Cleaner: o lírio da família Lily, limpinho e brilhando. -->
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0f3a42"/>
+      <stop offset="1" stop-color="#071a1e"/>
+    </linearGradient>
+    <linearGradient id="petala" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e2fafd"/>
+      <stop offset="1" stop-color="#3cc6d8"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="56" fill="url(#fundo)"/>
+  <rect x="3" y="3" width="250" height="250" rx="53" fill="none" stroke="#164a53" stroke-width="6"/>
+  <!-- haste e base -->
+  <rect x="123" y="150" width="10" height="56" rx="5" fill="#3cc6d8"/>
+  <rect x="78" y="196" width="100" height="18" rx="9" fill="#2a8f9c"/>
+  <!-- lírio -->
+  <g transform="translate(-28 62) scale(1.15)">
+    <path d="M136 108 C116 92 100 70 96 44 C118 52 134 76 136 108 Z" fill="#2a8f9c"/>
+    <path d="M136 108 C156 92 172 70 176 44 C154 52 138 76 136 108 Z" fill="#2a8f9c"/>
+    <path d="M136 112 C112 110 86 96 72 74 C66 64 58 66 58 76 C58 88 70 96 84 100 C102 106 120 110 136 112 Z" fill="url(#petala)"/>
+    <path d="M136 112 C160 110 186 96 200 74 C206 64 214 66 214 76 C214 88 202 96 188 100 C170 106 152 110 136 112 Z" fill="url(#petala)"/>
+    <path d="M136 116 C116 98 114 68 136 40 C158 68 156 98 136 116 Z" fill="#e2fafd"/>
+  </g>
+  <!-- brilhos de "limpo" -->
+  <path d="M58 40 L63 55 L78 60 L63 65 L58 80 L53 65 L38 60 L53 55 Z" fill="#ffffff"/>
+  <path d="M200 44 L203.5 54.5 L214 58 L203.5 61.5 L200 72 L196.5 61.5 L186 58 L196.5 54.5 Z" fill="#bff3fa"/>
+  <path d="M212 128 L214.5 135.5 L222 138 L214.5 140.5 L212 148 L209.5 140.5 L202 138 L209.5 135.5 Z" fill="#bff3fa"/>
+</svg>
