@@ -32,6 +32,7 @@ from PyQt6.QtWidgets import (
 )
 
 import limpeza
+from apoio import URL_APOIO
 import temas
 import varredura as v
 
@@ -508,6 +509,7 @@ class Janela(QMainWindow):
         self.banner = QLabel()
         self.banner.setObjectName("resultado")
         self.banner.setWordWrap(True)
+        self.banner.setOpenExternalLinks(True)  # o link de apoio abre no navegador
         self.banner.hide()
         self.avisos = QLabel()
         self.avisos.setObjectName("aviso")
@@ -703,6 +705,9 @@ class Janela(QMainWindow):
             texto = f"Pronto! Liberou <b>{v.formatar_tamanho(liberado)}</b>.&nbsp;&nbsp;" + " · ".join(partes)
             if rel.senha_cancelada:
                 texto += "<br>A senha não foi confirmada: os itens do sistema ficaram como estavam."
+        if liberado > 0:
+            # Melhor hora pra pedir um café: a pessoa acabou de ver o app funcionar.
+            texto += f'<br>Ajudou? <a href="{URL_APOIO}">☕ Me paga um café</a>'
         if rel.falhas:
             texto += "<br>Não deu para fazer: " + "; ".join(rel.falhas[:4])
             if len(rel.falhas) > 4:
